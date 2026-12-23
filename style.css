@@ -19,6 +19,12 @@ header {
     padding: 30px 20px 10px;
 }
 
+h1 {
+    font-size: 36px;
+    color: #2d67aa;
+    margin: 0;
+}
+
 button {
   background: #4a90e2;
   color: white;
@@ -49,6 +55,13 @@ button:hover,
     border-radius: 16px;
     padding: 10px;
     width: 260px;
+}
+
+.card p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #23559c;
+    margin: 10px 0 4px;
 }
 
 .card img {
