@@ -19,4 +19,49 @@ const memes = [
     {img: "img/meme/rabit_shh.jpg", type: "other", name: "Shh, let him cook"},
     {img: "img/meme/bunny_pancake.jpg", type: "other", name: "No thoughts, just pancake"},
     {img: "img/meme/buny_eye.jpg", type: "other", name: "Chat is this real?"}
-]
+];
+
+
+const btn = document.getElementById("btn");
+const result = document.getElementById("result");
+const pic = document.getElementById("pic");
+const text = document.getElementById("text");
+const gallery = document.getElementById("gallery");
+const filters = document.querySelectorAll(".filter");
+
+function show(type) {
+  gallery.innerHTML = "";
+
+  for (let m of memes) {
+    if (type === "all" || m.type === type) {
+      gallery.innerHTML += `
+        <div class="card">
+          <img src="${m.img}" alt="${m.text}">
+          <p>${m.text}</p>
+        </div>
+      `;
+    }
+  }
+}
+
+// random meme
+
+btn.addEventListener("click", function () {
+    let i = Math.floor(Math.random() * memes.length);
+    pic.src = memes[i].img;
+    pic.alt = memes[i].text;
+    text.textContent = memes[i].text;
+    result.classList.remove("hidden");
+    });
+
+for (let f of filters) {
+    f.addEventListener("click", function () {
+        for (let x of filters) {
+            x.classList.remove("active");
+        }
+        f.classList.add("active");
+        show(f.dataset.type);
+    });
+}
+
+show("all");
