@@ -2,7 +2,7 @@ const memes = [
     {img: "img/meme/Cat_Strawbery.jpg", type: "cat", text: "Main character energy"},
     {img: "img/meme/Silycat1.jpg", type: "cat", text: "BLEHHHH :P"},
     {img: "img/meme/cat_bulp.jpg", type: "cat", text: "Im sure that 2 days of no sleep will not affect me "},
-    {img: "img/meme/cat_food_disester.jpg", type: "cat", text: "When you try to cook but get cooked instead"},
+    {img: "img/meme/Cat_food_disester.jpg", type: "cat", text: "When you try to cook but get cooked instead"},
     {img: "img/meme/Cat_paw.jpg", type: "cat", text: "*Paws at you*"},
     {img: "img/meme/cat_short_leg.jpg", type: "cat", text: "Bulking season went to far"},
     {img: "img/meme/cat_sit_aura.jpg", type: "cat", text: "Bro is aura farming"},
